@@ -1,0 +1,20 @@
+{
+	"id": "scan-cat",
+	"format": 1,
+	"about": "Scanned pages in cat: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "cat.traineddata",
+			"path": "cat.traineddata.gz",
+			"bytes": 639980,
+			"sha256": "a5940015b62293b3f2c7372d68fb4ffa6b45afebd36f70aecf8f975066aa07fb",
+			"gzip": true,
+			"rawBytes": 1146012,
+			"rawSha256": "250db73cd5b380d2798581295dc12f20d0828cdb335a65d833d12dfdbf57117d"
+		}
+	],
+	"bytes": 639980
+}

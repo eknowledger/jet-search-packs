@@ -1,0 +1,20 @@
+{
+	"id": "scan-ces",
+	"format": 1,
+	"about": "Scanned pages in ces: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ces.traineddata",
+			"path": "ces.traineddata.gz",
+			"bytes": 1717937,
+			"sha256": "6bfadc58cefc062db38dec6c66f071309c6c8254d87b8c3244b2ff40a26ed3f8",
+			"gzip": true,
+			"rawBytes": 3795684,
+			"rawSha256": "934bcaf97ef3348413263331131c9fa7f55f30db333c711929c124fb635f7e1b"
+		}
+	],
+	"bytes": 1717937
+}

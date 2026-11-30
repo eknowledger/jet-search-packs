@@ -1,0 +1,20 @@
+{
+	"id": "scan-vie",
+	"format": 1,
+	"about": "Scanned pages in vie: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "vie.traineddata",
+			"path": "vie.traineddata.gz",
+			"bytes": 422083,
+			"sha256": "a5b0819fc13d4e341784b933434deccf67c4df79eff3ac0877fe8a94624c8c3b",
+			"gzip": true,
+			"rawBytes": 531275,
+			"rawSha256": "79df64caf7bcfb2a27df5042ecb6121e196eada34da774956995747636d5bfa1"
+		}
+	],
+	"bytes": 422083
+}

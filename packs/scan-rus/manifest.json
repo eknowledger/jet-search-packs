@@ -1,0 +1,20 @@
+{
+	"id": "scan-rus",
+	"format": 1,
+	"about": "Scanned pages in rus: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rus.traineddata",
+			"path": "rus.traineddata.gz",
+			"bytes": 1594493,
+			"sha256": "3404b2e431d8a33504a1c982c651490bae4f6913ea781db3c19a70ba44867000",
+			"gzip": true,
+			"rawBytes": 3861738,
+			"rawSha256": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225"
+		}
+	],
+	"bytes": 1594493
+}

@@ -1,0 +1,20 @@
+{
+	"id": "scan-spa",
+	"format": 1,
+	"about": "Scanned pages in spa: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "spa.traineddata",
+			"path": "spa.traineddata.gz",
+			"bytes": 1125535,
+			"sha256": "5e3dc4a78d5dcc2368f012c936824b9dcb718162a98729a1cdcd444518f5bb6f",
+			"gzip": true,
+			"rawBytes": 2294433,
+			"rawSha256": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+		}
+	],
+	"bytes": 1125535
+}

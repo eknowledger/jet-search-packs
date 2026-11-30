@@ -1,0 +1,29 @@
+{
+	"id": "photo-cyrillic",
+	"format": 1,
+	"about": "Images in cyrillic script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx",
+			"bytes": 7887627,
+			"sha256": "b3018ef2b09a0250b6e0c8e871c927098363e5fd4df890cc68e8358eb0aaf1bd",
+			"gzip": false,
+			"rawBytes": 7887627,
+			"rawSha256": "b3018ef2b09a0250b6e0c8e871c927098363e5fd4df890cc68e8358eb0aaf1bd"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1131,
+			"sha256": "db376656a271602d7d4e288114c020bc59d6f96a2e84672455d0fc79262b9608",
+			"gzip": true,
+			"rawBytes": 1663,
+			"rawSha256": "3e95f1581557162870cacdba5af91a4c6be2890710d395b0c3c7578e7ee5e6eb"
+		}
+	],
+	"bytes": 7888758
+}

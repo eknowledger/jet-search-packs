@@ -1,0 +1,20 @@
+{
+	"id": "scan-msa",
+	"format": 1,
+	"about": "Scanned pages in msa: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "msa.traineddata",
+			"path": "msa.traineddata.gz",
+			"bytes": 1181116,
+			"sha256": "6eda11cc9fe87f11a87febfa7f717b9036d6659e6f00fc0888e2de3fa4a3230c",
+			"gzip": true,
+			"rawBytes": 1747801,
+			"rawSha256": "e41a3e5febfec50c90371eb1cbb17a48b10cad387900e3420b1f134c1b766cba"
+		}
+	],
+	"bytes": 1181116
+}

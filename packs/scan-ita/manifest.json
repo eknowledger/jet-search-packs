@@ -1,0 +1,20 @@
+{
+	"id": "scan-ita",
+	"format": 1,
+	"about": "Scanned pages in ita: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ita.traineddata",
+			"path": "ita.traineddata.gz",
+			"bytes": 1269108,
+			"sha256": "6377e1f1ce5118cf88f90298f655e6f0f2299f8d1905d58fb349385eef3db3e2",
+			"gzip": true,
+			"rawBytes": 2701314,
+			"rawSha256": "b8f89e1e785118dac4d51ae042c029a64edb5c3ee42ef73027a6d412748d8827"
+		}
+	],
+	"bytes": 1269108
+}

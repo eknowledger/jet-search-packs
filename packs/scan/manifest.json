@@ -1,0 +1,85 @@
+{
+	"id": "scan",
+	"format": 1,
+	"about": "Scanned PDF pages: Tesseract (one thread) and English",
+	"sources": [
+		"Tesseract (tesseract-wasm 0.11.0, BSD-2-Clause wrapper; Tesseract engine Apache-2.0)",
+		"tessdata_fast (Apache-2.0)",
+		"OpenJPEG (BSD-2-Clause) as built by pdf.js 5.6.205 (Mozilla wrapper, BSD-style)"
+	],
+	"files": [
+		{
+			"name": "tesseract.js",
+			"path": "tesseract.js.gz",
+			"bytes": 16387,
+			"sha256": "92e1e5b2a956542ca20192368dac379c3a1472d5ba5a32d6ccdad61054019c2a",
+			"gzip": true,
+			"rawBytes": 46739,
+			"rawSha256": "f54e9c217433857f7e7d75faa59c601779203fec93d0e5efba6089ad02e05ea9"
+		},
+		{
+			"name": "tesseract-core.wasm",
+			"path": "tesseract-core.wasm.gz",
+			"bytes": 736686,
+			"sha256": "041f936cf4112bdff396bb7f1d3114964befd177390e977631fee14056fc0efc",
+			"gzip": true,
+			"rawBytes": 1839004,
+			"rawSha256": "3822dc6ee83d507f2bd2f83b97a3dd5dabf3ea71a9836d951602c9054615137e"
+		},
+		{
+			"name": "eng.traineddata",
+			"path": "eng.traineddata.gz",
+			"bytes": 1962155,
+			"sha256": "440ae25b13cf07bf03b5ddf1e2cd6197f6c688c2eda2b8f04484ba4e124f89c5",
+			"gzip": true,
+			"rawBytes": 4113088,
+			"rawSha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+		},
+		{
+			"name": "openjpeg.js",
+			"path": "openjpeg.js.gz",
+			"bytes": 3302,
+			"sha256": "6621d99a3e6632492ea04ba581928c8658f1ae23ee501c486abe217b75c1446e",
+			"gzip": true,
+			"rawBytes": 7006,
+			"rawSha256": "53c9b605d40606696958430e7ba311c069965db03dfd759faffd52ae3ddc021d"
+		},
+		{
+			"name": "openjpeg.wasm",
+			"path": "openjpeg.wasm.gz",
+			"bytes": 82040,
+			"sha256": "5162908024d23bd1b563835cf996ffaf5b5ed23c841544002bd4d1bcfdcbadbc",
+			"gzip": true,
+			"rawBytes": 250009,
+			"rawSha256": "67b8e2b162da472e98cb48d3d32e3e38fff481b9b32ff4818e78bb248af88ab2"
+		},
+		{
+			"name": "LICENSE_TESSERACT_WASM.txt",
+			"path": "LICENSE_TESSERACT_WASM.txt.gz",
+			"bytes": 732,
+			"sha256": "b42d8e286508f12edf6d49bbfa1d73bad75c1e38d5d85d32e95a514f36d71058",
+			"gzip": true,
+			"rawBytes": 1334,
+			"rawSha256": "4b2021f2e93e321ff8bece6f84c221109dd0f72475eaeed37c5929cc5c0a11aa"
+		},
+		{
+			"name": "LICENSE_OPENJPEG.txt",
+			"path": "LICENSE_OPENJPEG.txt.gz",
+			"bytes": 1072,
+			"sha256": "42c695796a0f2dab7a8251dab911d6784cf122fa4dc5b7cc6af517b96129f572",
+			"gzip": true,
+			"rawBytes": 2112,
+			"rawSha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+		},
+		{
+			"name": "LICENSE_PDFJS_OPENJPEG.txt",
+			"path": "LICENSE_PDFJS_OPENJPEG.txt.gz",
+			"bytes": 702,
+			"sha256": "af2f08f7d87b2c8990ae22ed3751b02b5ab8f84debb122e27a187e13e0075d95",
+			"gzip": true,
+			"rawBytes": 1285,
+			"rawSha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+		}
+	],
+	"bytes": 2803076
+}

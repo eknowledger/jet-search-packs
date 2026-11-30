@@ -1,0 +1,20 @@
+{
+	"id": "scan-ben",
+	"format": 1,
+	"about": "Scanned pages in ben: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ben.traineddata",
+			"path": "ben.traineddata.gz",
+			"bytes": 548295,
+			"sha256": "9f1f0d063c404ceb112bcbe6acb2f4397a8540607a23b6f07bf16a2a0d76882d",
+			"gzip": true,
+			"rawBytes": 855841,
+			"rawSha256": "31163084c279aaebd376216f0c3d5c17ad4b5fee8db49dae79c20000b5de5964"
+		}
+	],
+	"bytes": 548295
+}

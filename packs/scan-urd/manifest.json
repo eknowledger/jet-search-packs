@@ -1,0 +1,20 @@
+{
+	"id": "scan-urd",
+	"format": 1,
+	"about": "Scanned pages in urd: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "urd.traineddata",
+			"path": "urd.traineddata.gz",
+			"bytes": 1031604,
+			"sha256": "eb2fdc2c5150f62d079db79234942e5044f8a3b0e7f1339c30ba13392fccda38",
+			"gzip": true,
+			"rawBytes": 1398718,
+			"rawSha256": "62e8250ce2a994106e313a82e26a516a39e2cf159d0ce3c5b5008387fd0d555f"
+		}
+	],
+	"bytes": 1031604
+}

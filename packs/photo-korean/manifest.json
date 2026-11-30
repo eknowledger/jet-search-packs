@@ -1,0 +1,29 @@
+{
+	"id": "photo-korean",
+	"format": 1,
+	"about": "Images in korean script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 8283087,
+			"sha256": "9d90c2a1da0ea641b73b0f064426f8928409a6d2c63c72b298256f31564186a6",
+			"gzip": true,
+			"rawBytes": 13418787,
+			"rawSha256": "92f0b7785e64fc9090106a241cf4c1eb97472824558272751b88a2a4476d3a08"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 28730,
+			"sha256": "4c7d49527d45779e7a769f6843012346b39c3f21354451b410f8898e66566eb4",
+			"gzip": true,
+			"rawBytes": 47451,
+			"rawSha256": "a88071c68c01707489baa79ebe0405b7beb5cca229f4fc94cc3ef992328802d7"
+		}
+	],
+	"bytes": 8311817
+}

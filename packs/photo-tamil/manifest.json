@@ -1,0 +1,29 @@
+{
+	"id": "photo-tamil",
+	"format": 1,
+	"about": "Images in tamil script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx",
+			"bytes": 7885691,
+			"sha256": "c6d2b682d2a0ea4cb1fccdba295976f93fd439964d16cdc666cadef531accbee",
+			"gzip": false,
+			"rawBytes": 7885691,
+			"rawSha256": "c6d2b682d2a0ea4cb1fccdba295976f93fd439964d16cdc666cadef531accbee"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1155,
+			"sha256": "593bde3769ce9c10e401c9cf30870c4557bc092fc0807fc33d23399661f16df2",
+			"gzip": true,
+			"rawBytes": 1723,
+			"rawSha256": "85b541352ae18dc6ba6d47152d8bf8adff6b0266e605d2eef2990c1bf466117b"
+		}
+	],
+	"bytes": 7886846
+}

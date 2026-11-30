@@ -1,0 +1,20 @@
+{
+	"id": "scan-lat",
+	"format": 1,
+	"about": "Scanned pages in lat: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "lat.traineddata",
+			"path": "lat.traineddata.gz",
+			"bytes": 1731963,
+			"sha256": "536942b3938e587892a8daf08e9cc3ed4b4b5b23d3bb2ba91a72516b82643c10",
+			"gzip": true,
+			"rawBytes": 3187463,
+			"rawSha256": "3859d8ba60404f4b79830622625bbc76fb4ee2808eac1ad360ffa77f0a533328"
+		}
+	],
+	"bytes": 1731963
+}

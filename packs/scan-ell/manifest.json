@@ -1,0 +1,20 @@
+{
+	"id": "scan-ell",
+	"format": 1,
+	"about": "Scanned pages in ell: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ell.traineddata",
+			"path": "ell.traineddata.gz",
+			"bytes": 700115,
+			"sha256": "2d22a6af29ce24ddd24241f3394ad6dfb300340be407b7242023efeb7fc8aea2",
+			"gzip": true,
+			"rawBytes": 1419514,
+			"rawSha256": "4fba8a0b461038d51f1c20d043d4f2ac38c4e778f1b90830847f7bd8fa3ba726"
+		}
+	],
+	"bytes": 700115
+}

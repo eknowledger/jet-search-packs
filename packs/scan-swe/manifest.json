@@ -1,0 +1,20 @@
+{
+	"id": "scan-swe",
+	"format": 1,
+	"about": "Scanned pages in swe: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "swe.traineddata",
+			"path": "swe.traineddata.gz",
+			"bytes": 2505337,
+			"sha256": "d90d0f7f9587dd94b71a3a83d432592958da3910913777dddb26828c4bffee84",
+			"gzip": true,
+			"rawBytes": 4167034,
+			"rawSha256": "f7304988d41f833efebcc2d529df54b1903ecebbc3da1faabd19a0fddd4fe586"
+		}
+	],
+	"bytes": 2505337
+}

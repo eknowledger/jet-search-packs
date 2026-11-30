@@ -1,0 +1,20 @@
+{
+	"id": "scan-ukr",
+	"format": 1,
+	"about": "Scanned pages in ukr: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ukr.traineddata",
+			"path": "ukr.traineddata.gz",
+			"bytes": 1606606,
+			"sha256": "aac81769d4957414bde2fe26f98e49faa6d0acf712c05b80bc3d7fd9be5733a0",
+			"gzip": true,
+			"rawBytes": 3825102,
+			"rawSha256": "d59e53e2bded32f4445f124b4b00240fcac7e8044c003ab822ccb94f0b3db59b"
+		}
+	],
+	"bytes": 1606606
+}

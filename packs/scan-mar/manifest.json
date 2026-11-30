@@ -1,0 +1,20 @@
+{
+	"id": "scan-mar",
+	"format": 1,
+	"about": "Scanned pages in mar: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "mar.traineddata",
+			"path": "mar.traineddata.gz",
+			"bytes": 997578,
+			"sha256": "ddf169e9edf69c5a524034d9f5c6559c4a7da52287ae79f0fce1289ce05007de",
+			"gzip": true,
+			"rawBytes": 2118233,
+			"rawSha256": "0ba3f2d116972e72fe9e176bc84c38e81dfb6670f4ed1f7f6c8e16a27da7cb61"
+		}
+	],
+	"bytes": 997578
+}

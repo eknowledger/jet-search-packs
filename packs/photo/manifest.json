@@ -1,0 +1,66 @@
+{
+	"id": "photo",
+	"format": 1,
+	"about": "Images and Chinese/Japanese scans: PP-OCR v6-small (Latin, Chinese, Japanese) and its runtime",
+	"sources": [
+		"onnxruntime-web 1.31.1 (MIT)",
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ort.js",
+			"path": "ort.js.gz",
+			"bytes": 193775,
+			"sha256": "810675da5cff7ac99decba9d4b82cd01230884e5f344e33b2a8006f5321d56e7",
+			"gzip": true,
+			"rawBytes": 823379,
+			"rawSha256": "4f8c9e2241c34eda8515cee38b62ed9eb052c054a1e531591074459c8bd8ff97"
+		},
+		{
+			"name": "ort-wasm.mjs",
+			"path": "ort-wasm.mjs.gz",
+			"bytes": 15875,
+			"sha256": "1167668e41ca28cb32fe811d761f4e1db144afbe6154164675fc1e394a26bfd6",
+			"gzip": true,
+			"rawBytes": 47294,
+			"rawSha256": "d7f5425e5368cd5c78349a79713f2299ddaf81f78c100258de52150159b80b02"
+		},
+		{
+			"name": "ort-wasm.wasm",
+			"path": "ort-wasm.wasm.gz",
+			"bytes": 6915742,
+			"sha256": "9083e98d8d815da0b08564458887a77c11a65aea3f894e10ee4953c3bd9406d3",
+			"gzip": true,
+			"rawBytes": 29520971,
+			"rawSha256": "5ab8361783822d02a57d1e97cf2514bceb451a628f2b29ae0d7b6e618201ff8f"
+		},
+		{
+			"name": "det.onnx",
+			"path": "det.onnx.gz",
+			"bytes": 7519180,
+			"sha256": "ff62ba51085582108373015ca8674c7f8c67bc07c188f8a7c307c37570a98232",
+			"gzip": true,
+			"rawBytes": 9880512,
+			"rawSha256": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e"
+		},
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 18465805,
+			"sha256": "c76cac73b896a9ed32a42d7abb9448851b6378222deed7654a48b7d944eaf18e",
+			"gzip": true,
+			"rawBytes": 21159378,
+			"rawSha256": "5435fd747c9e0efe15a96d0b378d5bd157e9492ed8fd80edf08f30d02fa24634"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 44946,
+			"sha256": "58f0150337623f7eaf9946b3e5b787477b70ea8f7009674a29f8c993bf6f0ce4",
+			"gzip": true,
+			"rawBytes": 74947,
+			"rawSha256": "b5f2bfe2bdd9448429e3e82b51c789775d9b42f2403d082b00662eb77e401c5d"
+		}
+	],
+	"bytes": 33155323
+}

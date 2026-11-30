@@ -1,0 +1,29 @@
+{
+	"id": "photo-greek",
+	"format": 1,
+	"about": "Images in greek script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx",
+			"bytes": 7808735,
+			"sha256": "2acf17fcaea2bc81b878e311e6263b8885f48bb03796f75f9f30ed3242bbaa6d",
+			"gzip": false,
+			"rawBytes": 7808735,
+			"rawSha256": "2acf17fcaea2bc81b878e311e6263b8885f48bb03796f75f9f30ed3242bbaa6d"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 742,
+			"sha256": "c1dc84a225c3d39bec5539c19cf02b067bdfaba8c7c8ce6300e073a1de89f994",
+			"gzip": true,
+			"rawBytes": 1103,
+			"rawSha256": "31defc62c0c3ad3674a82da6192226a2ba98ef4ff014a7045cb88d59f9c3de31"
+		}
+	],
+	"bytes": 7809477
+}

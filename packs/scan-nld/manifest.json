@@ -1,0 +1,20 @@
+{
+	"id": "scan-nld",
+	"format": 1,
+	"about": "Scanned pages in nld: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "nld.traineddata",
+			"path": "nld.traineddata.gz",
+			"bytes": 2958034,
+			"sha256": "0cb6d734ed2d15cef2143340bcf8087bc4ed4cf265304e0ee91dfecfedc64999",
+			"gzip": true,
+			"rawBytes": 6050296,
+			"rawSha256": "ced0e5e046a84c908a6aa7accbef9a232c4a5d9a8276691b81c6ee64d02963f6"
+		}
+	],
+	"bytes": 2958034
+}

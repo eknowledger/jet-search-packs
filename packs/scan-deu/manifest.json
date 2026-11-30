@@ -1,0 +1,20 @@
+{
+	"id": "scan-deu",
+	"format": 1,
+	"about": "Scanned pages in deu: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "deu.traineddata",
+			"path": "deu.traineddata.gz",
+			"bytes": 850091,
+			"sha256": "7bd23948a6a5ad1771138902d67fa1d4f684bbde2783f01c1ac31fa2b8beb5bf",
+			"gzip": true,
+			"rawBytes": 1525436,
+			"rawSha256": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d"
+		}
+	],
+	"bytes": 850091
+}

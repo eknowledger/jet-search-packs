@@ -1,0 +1,20 @@
+{
+	"id": "scan-ara",
+	"format": 1,
+	"about": "Scanned pages in ara: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ara.traineddata",
+			"path": "ara.traineddata.gz",
+			"bytes": 715721,
+			"sha256": "090272d40d936ad88972221b4de9ccbf0bd4fcfb3f4560324456d02a1b9fa601",
+			"gzip": true,
+			"rawBytes": 1432056,
+			"rawSha256": "e3206d3dc87fd50c24a0fb9f01838615911d25168f4e64415244b67d2bb3e729"
+		}
+	],
+	"bytes": 715721
+}

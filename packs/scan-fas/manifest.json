@@ -1,0 +1,20 @@
+{
+	"id": "scan-fas",
+	"format": 1,
+	"about": "Scanned pages in fas: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "fas.traineddata",
+			"path": "fas.traineddata.gz",
+			"bytes": 309071,
+			"sha256": "e6c26671f6e67450744d58e1713c7d5b9307ec6b06d8bc102e1744133b867003",
+			"gzip": true,
+			"rawBytes": 431500,
+			"rawSha256": "db1c0a91208aff00d3cf1ed2c1d23f76419afd5f024688b4f71adc3f2ce4a505"
+		}
+	],
+	"bytes": 309071
+}

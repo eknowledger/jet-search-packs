@@ -1,0 +1,20 @@
+{
+	"id": "photo-det5",
+	"format": 1,
+	"about": "The PP-OCR v5-mobile detector, shared by the script packs",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "det.onnx",
+			"path": "det.onnx",
+			"bytes": 4826518,
+			"sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d",
+			"gzip": false,
+			"rawBytes": 4826518,
+			"rawSha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+		}
+	],
+	"bytes": 4826518
+}

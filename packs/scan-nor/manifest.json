@@ -1,0 +1,20 @@
+{
+	"id": "scan-nor",
+	"format": 1,
+	"about": "Scanned pages in nor: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "nor.traineddata",
+			"path": "nor.traineddata.gz",
+			"bytes": 2018918,
+			"sha256": "6af3c2aa7cdeafe4b531215789b648cf3b1ecd821327e753c96df02703f9fb84",
+			"gzip": true,
+			"rawBytes": 3610079,
+			"rawSha256": "0451eb4f8049ae78196806bf878a389a2f40f1386fe038568cf4441226ba6ef2"
+		}
+	],
+	"bytes": 2018918
+}

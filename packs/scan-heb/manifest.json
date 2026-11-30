@@ -1,0 +1,20 @@
+{
+	"id": "scan-heb",
+	"format": 1,
+	"about": "Scanned pages in heb: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "heb.traineddata",
+			"path": "heb.traineddata.gz",
+			"bytes": 475824,
+			"sha256": "6ba00d0bc3adfa1a02b4016b5ea16d12622b505a99f7b3c7b800366c70051b83",
+			"gzip": true,
+			"rawBytes": 961404,
+			"rawSha256": "11f9e43ab227f786352a50f75c94c2e9906f1baba86d93276da19da7ce0904db"
+		}
+	],
+	"bytes": 475824
+}

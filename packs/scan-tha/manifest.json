@@ -1,0 +1,20 @@
+{
+	"id": "scan-tha",
+	"format": 1,
+	"about": "Scanned pages in tha: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "tha.traineddata",
+			"path": "tha.traineddata.gz",
+			"bytes": 905028,
+			"sha256": "4ca992fdea7c36768a34515c95ec04a4500f1cd0cc48f9dcf3a45d8e688f3e02",
+			"gzip": true,
+			"rawBytes": 1072600,
+			"rawSha256": "294227cc2d1292b0acb28d61d4115c88252b96d466ca90b417cf4cf0c67bf07c"
+		}
+	],
+	"bytes": 905028
+}

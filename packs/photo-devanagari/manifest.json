@@ -1,0 +1,29 @@
+{
+	"id": "photo-devanagari",
+	"format": 1,
+	"about": "Images in devanagari script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx",
+			"bytes": 7912311,
+			"sha256": "cb789212ce96c69d3e74728ae4309d179281d68cb3945d0616b67cafab41c986",
+			"gzip": false,
+			"rawBytes": 7912311,
+			"rawSha256": "cb789212ce96c69d3e74728ae4309d179281d68cb3945d0616b67cafab41c986"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1276,
+			"sha256": "466ad1618417f0016cfe4b1aeaefb6a8b375dded091b40403cfbfeac75b6c883",
+			"gzip": true,
+			"rawBytes": 1943,
+			"rawSha256": "09c7440bfc5477e5c41052304b6b185aff8c4a5e8b2b4c23c1c706f6fe1ee9fc"
+		}
+	],
+	"bytes": 7913587
+}

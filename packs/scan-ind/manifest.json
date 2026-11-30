@@ -1,0 +1,20 @@
+{
+	"id": "scan-ind",
+	"format": 1,
+	"about": "Scanned pages in ind: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ind.traineddata",
+			"path": "ind.traineddata.gz",
+			"bytes": 607367,
+			"sha256": "b5a844a8181c16322f6547a2d02c648c9572e1dec563820de9e65d3ed4b44f76",
+			"gzip": true,
+			"rawBytes": 1122661,
+			"rawSha256": "69786901da87ab8766c1ea7fbb10b28f2110c14da3f6c8f2735df131fba95d88"
+		}
+	],
+	"bytes": 607367
+}

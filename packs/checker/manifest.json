@@ -1,0 +1,20 @@
+{
+	"id": "checker",
+	"format": 1,
+	"about": "Is there text in this picture: the PP-OCR v6-tiny detector",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "det.onnx",
+			"path": "det.onnx.gz",
+			"bytes": 1594389,
+			"sha256": "8f98aea4631a2bf91341ad4c5d8194fb69f6d7d956025ecbfe26fa21612522aa",
+			"gzip": true,
+			"rawBytes": 1780590,
+			"rawSha256": "193bab7a04fca699a6c82e6abb5b81bdb28177f0abd4062552b04908dafb19f8"
+		}
+	],
+	"bytes": 1594389
+}

@@ -1,0 +1,20 @@
+{
+	"id": "scan-tam",
+	"format": 1,
+	"about": "Scanned pages in tam: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "tam.traineddata",
+			"path": "tam.traineddata.gz",
+			"bytes": 1320996,
+			"sha256": "053b4c82a3626a9fb58e1bf59040f10f54831cc9716df08bd809a5585fe4b219",
+			"gzip": true,
+			"rawBytes": 3237963,
+			"rawSha256": "d02fbec24be4b07e32e80d0ccfc3b6b67a3c5d61c9d0a7c8532677990912c6ec"
+		}
+	],
+	"bytes": 1320996
+}

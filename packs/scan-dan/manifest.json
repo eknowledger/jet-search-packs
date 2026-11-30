@@ -1,0 +1,20 @@
+{
+	"id": "scan-dan",
+	"format": 1,
+	"about": "Scanned pages in dan: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "dan.traineddata",
+			"path": "dan.traineddata.gz",
+			"bytes": 1255263,
+			"sha256": "adf2983adf8ebdf4ead69c15862cf5471283ca0295078d895a1644ca0c6721a4",
+			"gzip": true,
+			"rawBytes": 2580059,
+			"rawSha256": "acb1fd074487a31d1294fcdfd7d7c673467ffd8aeacb2ccd61ebcbf04eb4e2fa"
+		}
+	],
+	"bytes": 1255263
+}

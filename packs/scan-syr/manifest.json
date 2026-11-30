@@ -1,0 +1,20 @@
+{
+	"id": "scan-syr",
+	"format": 1,
+	"about": "Scanned pages in syr: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "syr.traineddata",
+			"path": "syr.traineddata.gz",
+			"bytes": 1615578,
+			"sha256": "e916a632135503adc200b61667f2538e3d6b371e1751ce059cacd38dfea25483",
+			"gzip": true,
+			"rawBytes": 2207208,
+			"rawSha256": "7435b43466da8343619bdc43c4da8dc8581f21aab3337fa1bd22ed8a8c10af04"
+		}
+	],
+	"bytes": 1615578
+}

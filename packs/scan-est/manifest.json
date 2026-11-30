@@ -1,0 +1,20 @@
+{
+	"id": "scan-est",
+	"format": 1,
+	"about": "Scanned pages in est: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "est.traineddata",
+			"path": "est.traineddata.gz",
+			"bytes": 2008910,
+			"sha256": "5931ab62a6af707fc5e2134092d8a9f025a3b144c24b39c9bc50ad8ccd8c7e6e",
+			"gzip": true,
+			"rawBytes": 4458101,
+			"rawSha256": "515d4a773682b286369511e83fe412bcff16a92a886f99c761c1d760a7e30456"
+		}
+	],
+	"bytes": 2008910
+}

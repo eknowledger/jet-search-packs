@@ -1,0 +1,20 @@
+{
+	"id": "scan-hin",
+	"format": 1,
+	"about": "Scanned pages in hin: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "hin.traineddata",
+			"path": "hin.traineddata.gz",
+			"bytes": 920821,
+			"sha256": "f5b01cdad2294b57d6a7c34cce41550d59c3d910ea39fbf2d6b6d27fea28115f",
+			"gzip": true,
+			"rawBytes": 1122751,
+			"rawSha256": "4c73ffc59d497c186b19d1e90f5d721d678ea6b2e277b719bee4e2af12271825"
+		}
+	],
+	"bytes": 920821
+}

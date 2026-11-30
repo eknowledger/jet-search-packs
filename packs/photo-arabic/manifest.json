@@ -1,0 +1,29 @@
+{
+	"id": "photo-arabic",
+	"format": 1,
+	"about": "Images in arabic script: a PP-OCR v5-mobile recogniser",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx",
+			"bytes": 7998947,
+			"sha256": "799113ebf267fbe742deb99eb36e8d42c9ddc5291ceacf92add41b4d52a59110",
+			"gzip": false,
+			"rawBytes": 7998947,
+			"rawSha256": "799113ebf267fbe742deb99eb36e8d42c9ddc5291ceacf92add41b4d52a59110"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1525,
+			"sha256": "807882dd3762d55240d52dc09b1623155010cbc51b9bc38f4930d090be1b8d4a",
+			"gzip": true,
+			"rawBytes": 2369,
+			"rawSha256": "7f92f7dbb9b75a4787a83bfb4f6d14a8ab515525130c9d40a9036f61cf6999e9"
+		}
+	],
+	"bytes": 8000472
+}

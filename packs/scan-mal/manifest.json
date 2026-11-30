@@ -1,0 +1,20 @@
+{
+	"id": "scan-mal",
+	"format": 1,
+	"about": "Scanned pages in mal: a tessdata_fast language file",
+	"sources": [
+		"tessdata_fast (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "mal.traineddata",
+			"path": "mal.traineddata.gz",
+			"bytes": 2146458,
+			"sha256": "928ee315e3dbd97e68bc57de7de542e1d01068e57cb8df20b3c01e4bb860f4c2",
+			"gzip": true,
+			"rawBytes": 5275996,
+			"rawSha256": "bd05cbf1b197e7810d2903419aedb06f9ef77bfedf50b358673c1d18d707cdb4"
+		}
+	],
+	"bytes": 2146458
+}
