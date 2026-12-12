@@ -9,11 +9,20 @@
 		{
 			"name": "rec.onnx",
 			"path": "rec.onnx.gz",
-			"bytes": 8283087,
-			"sha256": "9d90c2a1da0ea641b73b0f064426f8928409a6d2c63c72b298256f31564186a6",
+			"bytes": 42421,
+			"sha256": "a5b9e5933e1fff1af44ea610a0f7ceb566b4fc0461e14f486fd4598bc432e539",
 			"gzip": true,
-			"rawBytes": 13418787,
-			"rawSha256": "92f0b7785e64fc9090106a241cf4c1eb97472824558272751b88a2a4476d3a08"
+			"rawBytes": 113219,
+			"rawSha256": "1b53b3f26b74f96b0d428808035aae39e21bccb5ed66bcbcab21c2f89b5c0a8e"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data.gz",
+			"bytes": 8238936,
+			"sha256": "5afdf41fef3fe024bb476ab6265a89f23690b5d8e98a361929827e182fa64ea7",
+			"gzip": true,
+			"rawBytes": 13306380,
+			"rawSha256": "003c2863520ba4a8a8b226b1b444ac6c60094570a5882cb00a75e09269f6a19b"
 		},
 		{
 			"name": "dict.txt",
@@ -25,5 +34,5 @@
 			"rawSha256": "a88071c68c01707489baa79ebe0405b7beb5cca229f4fc94cc3ef992328802d7"
 		}
 	],
-	"bytes": 8311817
+	"bytes": 8310087
 }

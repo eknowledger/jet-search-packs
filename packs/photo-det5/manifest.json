@@ -8,13 +8,22 @@
 	"files": [
 		{
 			"name": "det.onnx",
-			"path": "det.onnx",
-			"bytes": 4826518,
-			"sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d",
+			"path": "det.onnx.gz",
+			"bytes": 34462,
+			"sha256": "946fa32caf6782f62cc561bd3822b1b5f38cab7fa10e760e0ea0ce9b9834d7bf",
+			"gzip": true,
+			"rawBytes": 164662,
+			"rawSha256": "77569a93c0a5cffe016ac5523db5a713d812f659a933bdefdb0feb55c1512719"
+		},
+		{
+			"name": "det.data",
+			"path": "det.data",
+			"bytes": 4665440,
+			"sha256": "16354bbfe11d12ef314ea89ed7d1c534a00dd584a1af59a14f4673817c97fc60",
 			"gzip": false,
-			"rawBytes": 4826518,
-			"rawSha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+			"rawBytes": 4665440,
+			"rawSha256": "16354bbfe11d12ef314ea89ed7d1c534a00dd584a1af59a14f4673817c97fc60"
 		}
 	],
-	"bytes": 4826518
+	"bytes": 4699902
 }

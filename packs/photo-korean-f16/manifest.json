@@ -1,0 +1,38 @@
+{
+	"id": "photo-korean-f16",
+	"format": 1,
+	"about": "Images in korean script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47546,
+			"sha256": "ce1d258c9343d38d46b6e6d5f7004a54c6a7c13db52de54c25403f5a55eab9f1",
+			"gzip": true,
+			"rawBytes": 144556,
+			"rawSha256": "59777772490d6fbf3122b48e89bd23549e6fb2b4a290e3b422eb52877b85d64a"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data.gz",
+			"bytes": 4225993,
+			"sha256": "00ac3441b463727a983a9abcb6058f8508b61f80256d67e95bc9da7d78d3368d",
+			"gzip": true,
+			"rawBytes": 6638790,
+			"rawSha256": "75a693a599fd58ff05a6962146b5e351bd2564b53267ed213dc595a0c2d59141"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 28730,
+			"sha256": "4c7d49527d45779e7a769f6843012346b39c3f21354451b410f8898e66566eb4",
+			"gzip": true,
+			"rawBytes": 47451,
+			"rawSha256": "a88071c68c01707489baa79ebe0405b7beb5cca229f4fc94cc3ef992328802d7"
+		}
+	],
+	"bytes": 4302269
+}

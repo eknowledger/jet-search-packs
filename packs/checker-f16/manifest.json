@@ -1,0 +1,29 @@
+{
+	"id": "checker-f16",
+	"format": 1,
+	"about": "Is there text in this picture: the PP-OCR v6-tiny detector, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "det.onnx",
+			"path": "det.onnx.gz",
+			"bytes": 24596,
+			"sha256": "487765a48fb5a7fd8a7d20593ba29093deea127d39fb6dfc2a57693ca3134efd",
+			"gzip": true,
+			"rawBytes": 88337,
+			"rawSha256": "676231dbde7a34ea5a901c9fcd842aee5f07ae6d3014897df627c3f9a3509522"
+		},
+		{
+			"name": "det.data",
+			"path": "det.data",
+			"bytes": 839680,
+			"sha256": "8616037cbec262bee6b2b4336c10387e33476e80075e9446010981560aaa1dce",
+			"gzip": false,
+			"rawBytes": 839680,
+			"rawSha256": "8616037cbec262bee6b2b4336c10387e33476e80075e9446010981560aaa1dce"
+		}
+	],
+	"bytes": 864276
+}

@@ -1,0 +1,29 @@
+{
+	"id": "photo-det5-f16",
+	"format": 1,
+	"about": "The PP-OCR v5-mobile detector, shared by the script packs, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "det.onnx",
+			"path": "det.onnx.gz",
+			"bytes": 33487,
+			"sha256": "ed4d79343d25bc3fe252fe65a7f31a43576e2d91ebec43070bba50d11b9733f0",
+			"gzip": true,
+			"rawBytes": 163639,
+			"rawSha256": "28521ecf87bd13fc0e101cf54c4962433dfb1c8df6b82bae4d0cf4d0333a80ef"
+		},
+		{
+			"name": "det.data",
+			"path": "det.data.gz",
+			"bytes": 1745876,
+			"sha256": "696141e9bcbbcefd1bf1fdf91bdd7f574d3f43133a0daf5fbafc163f0caa2f42",
+			"gzip": true,
+			"rawBytes": 2322688,
+			"rawSha256": "f7d0c15fcc29e6736a8978e8eef4d982d71a1df0ee9dbaf9a7c50bef321ab8d9"
+		}
+	],
+	"bytes": 1779363
+}

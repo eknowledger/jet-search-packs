@@ -1,0 +1,38 @@
+{
+	"id": "photo-arabic-f16",
+	"format": 1,
+	"about": "Images in arabic script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47380,
+			"sha256": "42f23750ba031eb796562fedff543fbe39cf3303ebbf158b1e11b10b466e612e",
+			"gzip": true,
+			"rawBytes": 144554,
+			"rawSha256": "1aba20b2d908f1f0deccedab19b035d9922c01a439ccd2fcf8a4eb584ab4d47d"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data.gz",
+			"bytes": 3469906,
+			"sha256": "4013b27cebd39579256d5d5f47028905c3cec8b22a6508f9c2991df90cb4e4b6",
+			"gzip": true,
+			"rawBytes": 3928874,
+			"rawSha256": "6a4530d0d825538bc55d5cbc9394dd38abf3ef14c2996293350d45951caca132"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1525,
+			"sha256": "807882dd3762d55240d52dc09b1623155010cbc51b9bc38f4930d090be1b8d4a",
+			"gzip": true,
+			"rawBytes": 2369,
+			"rawSha256": "7f92f7dbb9b75a4787a83bfb4f6d14a8ab515525130c9d40a9036f61cf6999e9"
+		}
+	],
+	"bytes": 3518811
+}

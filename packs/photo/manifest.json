@@ -37,20 +37,38 @@
 		{
 			"name": "det.onnx",
 			"path": "det.onnx.gz",
-			"bytes": 7519180,
-			"sha256": "ff62ba51085582108373015ca8674c7f8c67bc07c188f8a7c307c37570a98232",
+			"bytes": 34486,
+			"sha256": "6658939c62fc98f95b1799ae797365a86fe692c213dd935c275ef22d3567e8d7",
 			"gzip": true,
-			"rawBytes": 9880512,
-			"rawSha256": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e"
+			"rawBytes": 99186,
+			"rawSha256": "6d44491ee7615fb0090ec985e2f1da98b6393dbf478497ce67b075872556259e"
+		},
+		{
+			"name": "det.data",
+			"path": "det.data.gz",
+			"bytes": 7482935,
+			"sha256": "f6ff622004cb8f8d9fa0fe9eb373b01093241cb7d32df2dd62a3d1ff2103dfca",
+			"gzip": true,
+			"rawBytes": 9786336,
+			"rawSha256": "27fe01331e63d3e651427c4465a84ffc87f40a8c5c4b997a8d78a503e9474ff0"
 		},
 		{
 			"name": "rec.onnx",
 			"path": "rec.onnx.gz",
-			"bytes": 18465805,
-			"sha256": "c76cac73b896a9ed32a42d7abb9448851b6378222deed7654a48b7d944eaf18e",
+			"bytes": 47428,
+			"sha256": "41916548b37663748b064fae97704b63063cc02cf2d699d4113ebd11623b4a27",
 			"gzip": true,
-			"rawBytes": 21159378,
-			"rawSha256": "5435fd747c9e0efe15a96d0b378d5bd157e9492ed8fd80edf08f30d02fa24634"
+			"rawBytes": 129300,
+			"rawSha256": "30f51af7ffa076281e1a9e2244868b2b439330e1ecc995fe9c8f790f9013591b"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data.gz",
+			"bytes": 18415850,
+			"sha256": "93dd0bf3a8b829be8c98c80eff3f6a269580867cee08f0ffdb26a8e525359740",
+			"gzip": true,
+			"rawBytes": 21034808,
+			"rawSha256": "808342dcb9bc40f6e270a72283e3a3782de1bb3a3a2473e3d59b997945a43c32"
 		},
 		{
 			"name": "dict.txt",
@@ -62,5 +80,5 @@
 			"rawSha256": "b5f2bfe2bdd9448429e3e82b51c789775d9b42f2403d082b00662eb77e401c5d"
 		}
 	],
-	"bytes": 33155323
+	"bytes": 33151037
 }

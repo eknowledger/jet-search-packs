@@ -1,0 +1,38 @@
+{
+	"id": "photo-greek-f16",
+	"format": 1,
+	"about": "Images in greek script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47774,
+			"sha256": "3008c80505617e9408cd93a1bff63006fcf77ff9382abf40ab3da2d16ef5597b",
+			"gzip": true,
+			"rawBytes": 145210,
+			"rawSha256": "6f3345b34247656436c948149c6df7fe6cac3ba77ac16c0074d5a7274caca2a8"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 3833056,
+			"sha256": "aa3a67af606b2923099e84165a777dc9bf643af1a3959447a5d2ab436b15c680",
+			"gzip": false,
+			"rawBytes": 3833056,
+			"rawSha256": "aa3a67af606b2923099e84165a777dc9bf643af1a3959447a5d2ab436b15c680"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 742,
+			"sha256": "c1dc84a225c3d39bec5539c19cf02b067bdfaba8c7c8ce6300e073a1de89f994",
+			"gzip": true,
+			"rawBytes": 1103,
+			"rawSha256": "31defc62c0c3ad3674a82da6192226a2ba98ef4ff014a7045cb88d59f9c3de31"
+		}
+	],
+	"bytes": 3881572
+}

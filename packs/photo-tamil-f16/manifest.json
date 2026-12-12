@@ -1,0 +1,38 @@
+{
+	"id": "photo-tamil-f16",
+	"format": 1,
+	"about": "Images in tamil script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47276,
+			"sha256": "530f2b349fca557aecff990c23c467c0f138de2493803247ccee24bf77946d84",
+			"gzip": true,
+			"rawBytes": 144554,
+			"rawSha256": "cd80f757b6089009766d4fcde45d008c98090665d1146131ee73565cc4cdc688"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 3872246,
+			"sha256": "3c03f5fc05e6172fa316d88a089bf3683e909989ebd0fef8ee164655e6ec8f3a",
+			"gzip": false,
+			"rawBytes": 3872246,
+			"rawSha256": "3c03f5fc05e6172fa316d88a089bf3683e909989ebd0fef8ee164655e6ec8f3a"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1155,
+			"sha256": "593bde3769ce9c10e401c9cf30870c4557bc092fc0807fc33d23399661f16df2",
+			"gzip": true,
+			"rawBytes": 1723,
+			"rawSha256": "85b541352ae18dc6ba6d47152d8bf8adff6b0266e605d2eef2990c1bf466117b"
+		}
+	],
+	"bytes": 3920677
+}

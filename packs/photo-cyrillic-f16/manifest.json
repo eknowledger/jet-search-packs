@@ -1,0 +1,38 @@
+{
+	"id": "photo-cyrillic-f16",
+	"format": 1,
+	"about": "Images in cyrillic script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47318,
+			"sha256": "24fb4d50b398146f03ff0b5349528c03f8e1b39c7ee2398e3ed61218af7dbb0e",
+			"gzip": true,
+			"rawBytes": 144554,
+			"rawSha256": "4d7c8eb8094b0eadf76138f07c97976ea8af339d7d73534844aa680cd584539c"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 3873214,
+			"sha256": "48532180c8cf0503f50eae745cffb2c8450a912caa19c4ef02ec218ee8167834",
+			"gzip": false,
+			"rawBytes": 3873214,
+			"rawSha256": "48532180c8cf0503f50eae745cffb2c8450a912caa19c4ef02ec218ee8167834"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1131,
+			"sha256": "db376656a271602d7d4e288114c020bc59d6f96a2e84672455d0fc79262b9608",
+			"gzip": true,
+			"rawBytes": 1663,
+			"rawSha256": "3e95f1581557162870cacdba5af91a4c6be2890710d395b0c3c7578e7ee5e6eb"
+		}
+	],
+	"bytes": 3921663
+}

@@ -1,0 +1,38 @@
+{
+	"id": "photo-thai-f16",
+	"format": 1,
+	"about": "Images in thai script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47241,
+			"sha256": "a3a7d63ee6a7c8cfa79d2ac7e06aee3a959da6707f2754af4b577e30689a3237",
+			"gzip": true,
+			"rawBytes": 144554,
+			"rawSha256": "74da5c4d871b67bd01beb11e331ed81a39924d74f193ed1fe61e1be1d996cf34"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 3874908,
+			"sha256": "ed301a3f31f7e49a78ed8f9e50216d9e1cbcd205c8a64895d45214eb4084c405",
+			"gzip": false,
+			"rawBytes": 3874908,
+			"rawSha256": "ed301a3f31f7e49a78ed8f9e50216d9e1cbcd205c8a64895d45214eb4084c405"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1179,
+			"sha256": "c49ad7dde03a6961caf837e63e84516bc67f068d58441f5468d21e96c1437cf1",
+			"gzip": true,
+			"rawBytes": 1767,
+			"rawSha256": "57f5406f94bb6688fb7077f7be65f08bbd71cecf48c01ea26c522cb5c4836b7a"
+		}
+	],
+	"bytes": 3923328
+}

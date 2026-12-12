@@ -8,12 +8,21 @@
 	"files": [
 		{
 			"name": "rec.onnx",
-			"path": "rec.onnx",
-			"bytes": 7808735,
-			"sha256": "2acf17fcaea2bc81b878e311e6263b8885f48bb03796f75f9f30ed3242bbaa6d",
+			"path": "rec.onnx.gz",
+			"bytes": 42211,
+			"sha256": "9a23f99d5d860ce4624609a451aff1bf2b342b2acbd9e6f0e4d1d3bcfe8d390e",
+			"gzip": true,
+			"rawBytes": 113217,
+			"rawSha256": "40ed767c283d8bbe0dcfe94482e084e90902374fbd011cf4d728056488f9a3e4"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 7696336,
+			"sha256": "6b2c83f8f7f43b49e880b247198070bfe63ea32908a9ba7e9dbd0b02dcffc663",
 			"gzip": false,
-			"rawBytes": 7808735,
-			"rawSha256": "2acf17fcaea2bc81b878e311e6263b8885f48bb03796f75f9f30ed3242bbaa6d"
+			"rawBytes": 7696336,
+			"rawSha256": "6b2c83f8f7f43b49e880b247198070bfe63ea32908a9ba7e9dbd0b02dcffc663"
 		},
 		{
 			"name": "dict.txt",
@@ -25,5 +34,5 @@
 			"rawSha256": "31defc62c0c3ad3674a82da6192226a2ba98ef4ff014a7045cb88d59f9c3de31"
 		}
 	],
-	"bytes": 7809477
+	"bytes": 7739289
 }

@@ -1,0 +1,84 @@
+{
+	"id": "photo-f16",
+	"format": 1,
+	"about": "Images and Chinese/Japanese scans: PP-OCR v6-small (Latin, Chinese, Japanese) and its runtime, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"onnxruntime-web 1.31.1 (MIT)",
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "ort.js",
+			"path": "ort.js.gz",
+			"bytes": 193775,
+			"sha256": "810675da5cff7ac99decba9d4b82cd01230884e5f344e33b2a8006f5321d56e7",
+			"gzip": true,
+			"rawBytes": 823379,
+			"rawSha256": "4f8c9e2241c34eda8515cee38b62ed9eb052c054a1e531591074459c8bd8ff97"
+		},
+		{
+			"name": "ort-wasm.mjs",
+			"path": "ort-wasm.mjs.gz",
+			"bytes": 15875,
+			"sha256": "1167668e41ca28cb32fe811d761f4e1db144afbe6154164675fc1e394a26bfd6",
+			"gzip": true,
+			"rawBytes": 47294,
+			"rawSha256": "d7f5425e5368cd5c78349a79713f2299ddaf81f78c100258de52150159b80b02"
+		},
+		{
+			"name": "ort-wasm.wasm",
+			"path": "ort-wasm.wasm.gz",
+			"bytes": 6915742,
+			"sha256": "9083e98d8d815da0b08564458887a77c11a65aea3f894e10ee4953c3bd9406d3",
+			"gzip": true,
+			"rawBytes": 29520971,
+			"rawSha256": "5ab8361783822d02a57d1e97cf2514bceb451a628f2b29ae0d7b6e618201ff8f"
+		},
+		{
+			"name": "det.onnx",
+			"path": "det.onnx.gz",
+			"bytes": 31942,
+			"sha256": "b8fbbc1c24700ee0d821ae715297bbe5162a5baca72d4f02073861c836b1ef0e",
+			"gzip": true,
+			"rawBytes": 96394,
+			"rawSha256": "a16c10585aa5904d1cc98db67c4bedef3d886b1d4dc49efa1a62d81326d40e25"
+		},
+		{
+			"name": "det.data",
+			"path": "det.data.gz",
+			"bytes": 3490700,
+			"sha256": "b214e2a9d2408057ec1c8f5ce876d7fe586a0be9f12c51fa3dcacc109a69120e",
+			"gzip": true,
+			"rawBytes": 4882128,
+			"rawSha256": "e438841376005a4e55ac4939bc843c6f5905ad4256e39712dbdddb25f6e44166"
+		},
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 41012,
+			"sha256": "2e273b507788093eb43e6ac41a8470ec23f952e44847cd4d7d02b4afaa4f34a9",
+			"gzip": true,
+			"rawBytes": 122174,
+			"rawSha256": "80afc610702eb09ce3fccd136210779fb5cd01b0bb8e3e038876fed7c79a46e9"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data.gz",
+			"bytes": 9182316,
+			"sha256": "fe0ce0ec17489b52e62243ef475a65c2ab36c395857945728801d2ce8097b335",
+			"gzip": true,
+			"rawBytes": 10505980,
+			"rawSha256": "42e997acd0ee51803805b7de3b833df82acefac98cea243cc3af57a15938bee5"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 44946,
+			"sha256": "58f0150337623f7eaf9946b3e5b787477b70ea8f7009674a29f8c993bf6f0ce4",
+			"gzip": true,
+			"rawBytes": 74947,
+			"rawSha256": "b5f2bfe2bdd9448429e3e82b51c789775d9b42f2403d082b00662eb77e401c5d"
+		}
+	],
+	"bytes": 19916308
+}

@@ -1,0 +1,38 @@
+{
+	"id": "photo-devanagari-f16",
+	"format": 1,
+	"about": "Images in devanagari script: a PP-OCR v5-mobile recogniser, in half precision (float16), for GPUs with shader-f16",
+	"sources": [
+		"PaddleOCR PP-OCR models (Apache-2.0)"
+	],
+	"files": [
+		{
+			"name": "rec.onnx",
+			"path": "rec.onnx.gz",
+			"bytes": 47114,
+			"sha256": "cba86c25e54a65724660b11cba2f4434cdc4211917c1da497e9253c1766a8487",
+			"gzip": true,
+			"rawBytes": 144554,
+			"rawSha256": "3c071f8d2087e845fb4643b94ae6a31a660c2b6c4c62f7d82bdd11b59b8cb312"
+		},
+		{
+			"name": "rec.data",
+			"path": "rec.data",
+			"bytes": 3885556,
+			"sha256": "e6f85e0ac208215849ab95aa30cf654ccda030801e530308f848858307ae6498",
+			"gzip": false,
+			"rawBytes": 3885556,
+			"rawSha256": "e6f85e0ac208215849ab95aa30cf654ccda030801e530308f848858307ae6498"
+		},
+		{
+			"name": "dict.txt",
+			"path": "dict.txt.gz",
+			"bytes": 1276,
+			"sha256": "466ad1618417f0016cfe4b1aeaefb6a8b375dded091b40403cfbfeac75b6c883",
+			"gzip": true,
+			"rawBytes": 1943,
+			"rawSha256": "09c7440bfc5477e5c41052304b6b185aff8c4a5e8b2b4c23c1c706f6fe1ee9fc"
+		}
+	],
+	"bytes": 3933946
+}
